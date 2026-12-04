@@ -1,1 +1,81 @@
-{"test":1}
+{
+  "name": "LiLite 轻哩 软件源",
+  "message": "轻哩 LiLite —— iOS/iPadOS B 站第三方客户端，未签名 IPA，请用全能签/轻松签签名安装。\n源地址：https://github.com/Jiwxan/lilite-source",
+  "identifier": "https://github.com/Jiwxan/lilite-source",
+  "sourceURL": "https://github.com/Jiwxan/lilite-source",
+  "sourceicon": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+  "apps": [
+    {
+      "name": "轻哩 LiLite",
+      "version": "1.0.60",
+      "versionDate": "2026-12-04T09:13:54+08:00",
+      "versionDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论再也打不开的问题。\n- 评论区刚弹出就收起时，不再从屏幕顶部滑下来。\n- 展开和收起评论区时，作者、标题和右侧按钮跟着评论区渐隐和恢复，不再先缩小再弹回；弹幕随评论区逐步上移，不再一下跳一行。\n- 收起评论区时把手不再多停留一瞬，展开后评论内容更早出现。\n\n### iPhone Duo\n\n- 合上再展开后不再留下空白侧栏，外屏上不再多出一张空白表单。\n- 内屏点评论时，视频随右侧评论栏一起让位。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
+      "size": "35311561",
+      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "#3F8DF5",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "identifier": "com.liuliuya.PiliNative"
+    },
+    {
+      "name": "轻哩 LiLite",
+      "version": "1.0.59",
+      "versionDate": "2026-12-04T02:09:05+08:00",
+      "versionDescription": "### 评论\n\n- 修复评论发出后只有自己能看到、游客看不到的问题。原因是读取评论、发表评论和设备激活用的客户端身份不一致，现在统一成同一个身份，评论也从所在页面发出。\n- 评论可见性检查只给出明确结果：游客能看到、仅自己可见，或没找到这条评论。\n\n### 竖屏视频\n\n- 打开评论区时视频继续播放，不再暂停。\n- 展开和收起评论区时，视频和评论区一起移动。\n…",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.59/LiLite-1.0.59-unsigned.ipa",
+      "size": "35289116",
+      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "#3F8DF5",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "identifier": "com.liuliuya.PiliNative"
+    },
+    {
+      "name": "轻哩 LiLite",
+      "version": "1.0.58",
+      "versionDate": "2026-12-03T13:41:06+08:00",
+      "versionDescription": "### 评论\n\n- 发表评论时显示平台返回的审核提示。平台要求验证且尚未签发评论编号时，编辑器会保留草稿。\n- 检查主评论时先在游客最新评论首页核对评论编号，再查直达入口。现在能区分游客在列表找到、仅能直达、作者能读到和查询受限。楼中楼按页核对回复编号。\n- 部分评论仍可能出现作者可见、游客未找到。本版改进了状态判断和提示，该现象的原因仍在排查。\n\n### 推荐、动态和播放\n…",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.58/LiLite-1.0.58-unsigned.ipa",
+      "size": "35253874",
+      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "#3F8DF5",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "identifier": "com.liuliuya.PiliNative"
+    },
+    {
+      "name": "轻哩 LiLite",
+      "version": "1.0.57",
+      "versionDate": "2026-12-03T07:57:29+08:00",
+      "versionDescription": "### MPV 播放 HDR 和杜比视界\n\n- 在 iPhone 或 iPad 上选择 MPV 后，支持硬解的 HDR 和杜比视界视频可直接由 MPV 播放。画面保留 10 位色深和逐帧杜比视界元数据，系统根据屏幕能力显示。\n- 切换质质时保留攭放进度、倍速和静音状态。遇到不兼容的视频输出时，自动尝试 AVPlayer。\n…",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.57/LiLite-1.0.57-unsigned.ipa",
+      "size": "35248305",
+      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "#3F8DF5",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "identifier": "com.liuliuya.PiliNative"
+    },
+    {
+      "name": "轻哩 LiLite",
+      "version": "1.0.56",
+      "versionDate": "2026-12-03T04:02:42+08:00",
+      "versionDescription": "### 首页和动态\n\n- 在「设置 → 外观与布局 → 导航布局」打开「横滑切换主栏目」，就能左右滑动切换首页、动态和我的。开启后，轻点顶栏切换频道和分类。\n- 浏览动态时，顶栏随向下浏览收起，往回滑就展开。分类里移除了「UP 主」，点头像仍可查看该 UP 主的动态。\n- 优化 iPad 顶栏首次出现的位置、多列动态滚动和横滑收尾。调整折叠屏展开与收起后的搜索布局。\n\n### 播放和评论\n…",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.56/LiLite-1.0.56-unsigned.ipa",
+      "size": "35234006",
+      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "#3F8DF5",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "identifier": "com.liuliuya.PiliNative"
+    },
+    {
+      "name": "轻哩 LiLite",
+      "version": "1.0.55",
+      "versionDate": "2026-12-02T15:55:58+08:00",
+      "versionDescription": "**直播**\n\n- 进直播间更快：点开就先显示房间封面，不再黑屏等画面。\n- 从后台回到直播间不再黑屏：先显示离开时的画面，再自动接到直播最新进度。\n- 直播和视频的画中画重新调过：开了自动画中画时回桌面直接进小窗，点回来无缝退回页面里接着播；直播的小窗里不能快进快退。\n- 底部加了渐变（参照官方），弹幕区顶部渐隐。\n\n**视频**\n…",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.55/LiLite-1.0.55-unsigned.ipa",
+      "size": "34876642",
+      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "#3F8DF5",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "identifier": "com.liuliuya.PiliNative"
+    }
+  ]
+}
