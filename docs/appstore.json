@@ -7,9 +7,21 @@
   "apps": [
     {
       "name": "轻哩 LiLite",
+      "version": "1.0.64",
+      "versionDate": "2026-12-06T12:49:53+08:00",
+      "versionDescription": "### 新功能\n\n- 签名到期提醒（自签安装）：设置 › 关于与支持 › 版本与更新 › 签名到期提醒，默认开启。可以看到签名类型和到期时间。免费 Apple ID 签名从到期前两天起每天提醒，最后一天每隔几小时提醒一次；其他证书从到期前一周起每天提醒。用 AltStore / SideStore 装的，点提醒可以直接打开它们刷新。\n- 巨魔（TrollStore）安装可以在应用内直接更新：点「竆即更新」交给 TrollStore 下载安装。越狱等其他安装方式会先试 TrollStore，没有的话在 Safari 里下载安装包。\n- 「发现新版本」弹窗重做：显示应用图标和版本变化，更新说明按题、列表排好，太长时可以滚动。\n- 直播小窗可以甧到或拖到屏幕两侧收起，声音照常播放；点边上的把手或往里拉就放出来。点播小窗不变。\n\n### 改进\n\n- 播放器里选的「画面尺寸」只对当前视频有效，换视频后回到设置里的「视频比例」。全屏「更多」里「画面尺寸」挪到了「播放方式」前面。\n- 顶栏渐变模糊在深色模式下不再发灰发脏；设置等二级页面的标题栏也改成逐渐淡出的柔和边缘。\n- 推入、返回子页面时，标题和搜索框跟着页面一起滑动，不再原地淡入淡出。\n- 从链接打开视频时提前请求视频详情；mpv 内核从头播放时少一次多余的定位，起播更快。\n- 观看记录、离线缓存合集和播放器进度预计更流畅。\n\n### 修复\n\n- 评论区「删除这条评论？」的确认框从这条评论的 ⋬ 旁边弹出，不再跑到列表顶上或左上y.。\n- AVPlayer 内核：「自动画中画」关着时，回案顶不再自己的小窗，和 mpv 内核一起。\n- AVPlayer 内核：「更多 → 画中画」按钮恢复可用。\n- 全屏面�s里的「隐空播放」不再自己的閪出一个高䮮桶。\n- 换回默认主题后，“我的”等分秄列表的卡片之间不再露出盽条；主题額「使用中」那一行的分隔线衶全。\n- 规看记录、关注等带搜索框的页面，从左边编滑动返回又取消后，不再变成大标题。\n- iOS 17 不首页长按卡片帾脜单时，适遇卡片不在屏幕上的情况不再忽退。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.64/LiLite-1.0.64-unsigned.ipa",
+      "size": "35911770",
+      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "#3F8DF5",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "identifier": "com.liuliuya.PiliNative"
+    },
+    {
+      "name": "轻哩 LiLite",
       "version": "1.0.63",
       "versionDate": "2026-12-05T19:58:51+08:00",
-      "versionDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "versionDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n…",
       "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
       "size": "35833118",
       "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
@@ -21,7 +33,7 @@
       "name": "轻哩 LiLite",
       "version": "1.0.62",
       "versionDate": "2026-12-05T17:50:25+08:00",
-      "versionDescription": "### 新功能\n\n- 扫一扫：在「我的」右上角菜单里。可以像官方客户端一样扫码登录电视、平板和电脑网页，确认页显示当前账号，异地登录时会提示；也能扫视频、空间、直播等链接直接打开，其他网址和文字可以复制或在浏览器打开。支持相机、从相册识别和手电筒。\n…",
+      "versionDescription": "### 新功能\n\n- 扫一扫：在「我的」右上角菜单里。可以像官方客户���一样扫码登录电视、平板和电脑网页，确认页显示当前账号，异地登录时会提示；也能扫视频、空间、直播等链接直接打开，其他网址和文字可以复制或在浏览器打开。支持相机、从相册识别和手电筒。\n…",
       "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.62/LiLite-1.0.62-unsigned.ipa",
       "size": "35824375",
       "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
@@ -33,7 +45,7 @@
       "name": "轻哩 LiLite",
       "version": "1.0.61",
       "versionDate": "2026-12-05T02:25:32+08:00",
-      "versionDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n…",
+      "versionDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶最的头像、搜索、消息和分区标签悮淮在内容上方，下觉的内容同上渐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在���置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n…",
       "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
       "size": "35316205",
       "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
@@ -45,7 +57,7 @@
       "name": "轻哩 LiLite",
       "version": "1.0.60",
       "versionDate": "2026-12-04T09:13:54+08:00",
-      "versionDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论再也打不开的问题。\n- 评论区刚弹出就收起时，不再从屏幕顶部滑下来。\n- 展开和收起评论区时，作者、标题和右侧按钮跟着评论区渐隐和恢复，不再先缩小再弹回；弹幕随评论区逐步上移，不再一下跳一行。\n- 收起评论区时把手不再多停留一瞬，展开后评论内容更早出现。\n\n### iPhone Duo\n…",
+      "versionDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论名也打不开的问题。\n- 评论区列弹出就锁收起时，不再从屏幵页部滑下来。\n- 展开和收起评论区时，作者、标题和左侧按钮跟着评论区渐隐和悢复，不再先缩小再弹変；弹幵随评论区逐步上痻，不再一下賳一行。\n- 收起评论区时把手不再多停留一眷，展开后评论内容更早出现。\n\n### iPhone Duo\n…",
       "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
       "size": "35311561",
       "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
@@ -57,25 +69,6 @@
       "name": "轻哩 LiLite",
       "version": "1.0.59",
       "versionDate": "2026-12-04T02:09:05+08:00",
-      "versionDescription": "### 评论\n\n- 修复评论发出后只有自己能看到、游客看不到的问题。原因是读取评论、发表评论和设备激活用的客户端身份不一致，现在统一成同一个身份，评论也从所在页面发出。\n- 评论可见性检查只给出明确结果：游客能看到、仅自己可见，或没找到这条评论。\n\n### 竖屏视频\n\n- 打开评论区时视频继续播放，不再暂停。\n- 展开和收起评论区时，视频和评论区一起移动。\n…",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.59/LiLite-1.0.59-unsigned.ipa",
-      "size": "35289116",
-      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
-      "tintColor": "#3F8DF5",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "identifier": "com.liuliuya.PiliNative"
-    },
-    {
-      "name": "轻哩 LiLite",
-      "version": "1.0.58",
-      "versionDate": "2026-12-03T13:41:06+08:00",
-      "versionDescription": "### 评论\n\n- 发表评论时显示平台返回的审核提示。平台要求验证且尚未签发评论编号时，编辑器会保留草稿。\n- 检查主评论时先在游客最新评论首页核对评论编号，再查直达入口。现在能区分游客在列表找到、仅能直达、作者能读到和查询受限。楼中楼按页核对回复编号。\n- 部分评论仍可能出现作者可见、游客未找到。本版改进了状态判断和提示，该现象的原因仍在排查。\n\n### 推荐、动态和播放\n…",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.58/LiLite-1.0.58-unsigned.ipa",
-      "size": "35253874",
-      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
-      "tintColor": "#3F8DF5",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "identifier": "com.liuliuya.PiliNative"
-    }
-  ]
-}
+      "versionDescription": "### 评论\n\n- 修复评论�>G��B;�>��r'����Ǣ��r/�"Î��㖺��r/��7�"Þj�^���c��:�n��b����>[�����8X�����N��Y(Ί��ZH~k�kK�K��yJ�y�NZ�.h�~y�N���K��K��K��{N���x�Yʎ{��K�h�Y�K�K�����K����Ί�N��K��K��h�Yʎ�^��.X�X{�8%�����N��X���xh
+~j8i�^X�>{��X{�i��z�i[h���ɮk��Z�.k�^jY�X�8K�^�z�[{X���x���h�nh��K��X����i���N��8%����222z�n[��xn�)�����h�>[���N��Xˮi{n�xn�){�~{��i*�iK����K��Xh�i�.X�8%���[^[�Y(�iKn�[z��N��Xˮi{n��Ίxn��^Y(Ί�N��XˮK��[~z{�X��8%��(
+b"�Т&F�v���EU$�#�&�GG3���v�F�V"�6���ƗVƗW�#332�ƔƗFR�&V�V6W2�F�v���B�c��S��ƔƗFR���S��V�6�v�VB�"�Т'6��R#�#3S#��b"�Т&�6��U$�#�&�GG3���&r�v�F�V'W6W&6��FV�B�6���ƗVƗW�#332�ƔƗFR�����&W6�W&6W2�'&�B��6����r"�Т'F��D6���"#�"34c�DcR"�Т&'V�F�T�FV�F�f�W"#�&6���ƗVƗW���Ɣ�F�fR"�Т&�FV�F�f�W"#�&6���ƗVƗW���Ɣ�F�fR Т�Т�Ч�Р
