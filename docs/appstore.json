@@ -7,75 +7,6 @@
   "apps": [
     {
       "name": "轻哩 LiLite",
-      "version": "1.0.66",
-      "versionDate": "2026-12-06T23:00:56+08:00",
-      "versionDescription": "### 新功能\n\n- 竖屏视频和视频详情页之间连贯播放：从详情页点「竖屏」、在竖屏里点「详情」或返回，播放器都不停、不重新加载、不黑屏。在竖屏里滑到别的视频再返回，详情页会接着放那一条。\n- 导航布局：主栏目可以加「消息」和「搜索」。加了「消息」后未读数标在消息上，「搜索」固定在底栏最后。主题包也可以给消息栏目配图标。\n- iPad 和 Duo：设置 › 内容与推荐 › 推荐过滤 里可以选「首页列数」（自动或 2–6 列，窗口变窄时自动减少）。\n\n### 改进\n\n- iPad 默认首页 4 列、动态瀑布流 2 列，原来是 5 列和 3 列。\n- 设置 › 外观与布局 里加回「顶栏渐变模糊」开关。打开后，首页和动态顶栏上的各个按钮各自悬浮，后面的列表渐变模糊。没手动设置过时，iPad 和 Duo 内屏默认打开，手机默认关闭（保持整条磨砂）。\n\n### 修复\n\n- iPad 上顶栏和系统标签栏在同一排时，频道条等横排标签的字不再发糊。\n- 视频页开「播放画面延伸到屏幕边缘」时，顶部阴影从画面最上沿开始画，状态栏下沿不再留一条硬线；返回键和右上角按钮回到同一行。\n- iPad 开「改用侧边栏」后，横屏显示左下角竖栏时，系统顶部标签栏不再一起出现；在视频页上转屏，顶栏也不会盖到视频页上。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
-      "size": "35999434",
-      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
-      "tintColor": "#3F8DF5",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "identifier": "com.liuliuya.PiliNative"
-    },
-    {
-      "name": "轻哩 LiLite",
-      "version": "1.0.65",
-      "versionDate": "2026-12-06T20:17:38+08:00",
-      "versionDescription": "### 新功能\n\n- 竖屏视频右上角 ⋯ 菜单加了「倍速」，不用把倍速键放进底栏也能选一个持续的速度。\n- 视频页画面支持多指操作：长按倍速时，另一只手指仍然可以点暂停等按钮。\n- `piliplus://story/<id>` 链接可以直接打开竖屏视频。\n\n### 改进\n\n- 底栏后面的内容不再被一层很重的模糊盖住，和系统自带 App 一样。\n…",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.65/LiLite-1.0.65-unsigned.ipa",
-      "size": "35969973",
-      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
-      "tintColor": "#3F8DF5",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "identifier": "com.liuliuya.PiliNative"
-    },
-    {
-      "name": "轻哩 LiLite",
-      "version": "1.0.64",
-      "versionDate": "2026-12-06T12:49:53+08:00",
-      "versionDescription": "### 新功能\n\n- 签名到期提醒（自签安装）：设置 › 关于与支持 › 版本与更新 › 签名到期提醒，默认开启。可以看到签名类型和到期时间。免费 Apple ID 签名从到期前两天起每天提醒，最后一天每隔几小时提醒一次；其他证书从到期前一周起每天提醒。用 AltStore / SideStore 装的，点提醒可以直接打开它们刷新。\n…",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.64/LiLite-1.0.64-unsigned.ipa",
-      "size": "35911770",
-      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
-      "tintColor": "#3F8DF5",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "identifier": "com.liuliuya.PiliNative"
-    },
-    {
-      "name": "轻哩 LiLite",
-      "version": "1.0.63",
-      "versionDate": "2026-12-05T19:58:51+08:00",
-      "versionDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n…",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
-      "size": "35833118",
-      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
-      "tintColor": "#3F8DF5",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "identifier": "com.liuliuya.PiliNative"
-    },
-    {
-      "name": "轻哩 LiLite",
-      "version": "1.0.62",
-      "versionDate": "2026-12-05T17:50:25+08:00",
-      "versionDescription": "### 新功能\n\n- 扫一扫：在「我的」右上角菜单里。可以像官方客户端一样扫码登录电视、平板和电脑网页，确认页显示当前账号，异地登录时会提示；也能扫视频、空间、直播等链接直接打开，其他网址和文字可以复制或在浏览器打开。支持相机、从相册识别和手电筒。\n…",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.62/LiLite-1.0.62-unsigned.ipa",
-      "size": "35824375",
-      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
-      "tintColor": "#3F8DF5",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "identifier": "com.liuliuya.PiliNative"
-    },
-    {
-      "name": "轻哩 LiLite",
-      "version": "1.0.61",
-      "versionDate": "2026-12-05T02:25:32+08:00",
-      "versionDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n…",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
-      "size": "35316205",
-      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
-      "tintColor": "#3F8DF5",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "identifier": "com.liuliuya.PiliNative"
-    }
-  ]
-}
+      "version": "1.0.67",
+      "versionDate": "2026-12-07T17:32:50+08:00",
+      "versionDescription": "### 新功能\n\n- 接力（HandoffE��'��k�r���A�������+�r/�j����G��V��&����[��?����G�"[�nӚJ��^Ӿ�3�>��r���A�����'�>����>â������+��;��/��?�v{�:'��打开，视频从同一进度继续。另一台设备没装轻哩时会打开 bilibili.com 的同一页面。两台设备上的轻哩需要用同一个签名团队签名，接力才能互通。\n- 竖屏视频：点标题会打开简介，有完整标题、播放数、弹幕数、发布日期、BV 号和简介，下面掉�`9�+�+�:+���#:)�h�y�i�n.9��y�/�� �TY9."�.�y�+�c��g,9leyo 9�!�h�8� ��H:+���k�8�.�:+鹠�y.#���y�/����b-�:a�9b�9.��.)9.*�o 9al��&��H8�#9��o :)�h�zhmy����h�i#y.��n���#{�&�n�:+�9�d�o ;�#9d�9.�ybcy. 9�-�� �al���yd#��#9g*9�.�gh�."���yb�:, ��9.��n����o :)�h�zhmyd#�/�y� y.#yc�8� ��H8�#9�c:gh�/�y� y��lc��#{�&�n�:+�9al�e�{�#9c�g*9�b��.�."��"x� ��d�o 9d#�/��.�����i��hmy�bzhmzgh�.#z-���`:/k;�#9aj9lc���y�/��i�n.9�*�/���ix� ������9�.z/����H9d":f�gh��o��&��h�g*9��y�/��9i&�:)�h�y/&����b!�:d$9�dy�/;�#9od�bcz/�y. :j�9.��nm���b,9.+ze�8� ��!�h�:a�9�+9�iyl,yn)�9c���;�#9.#ya�y�/��.��$8�#H8�$x�$x�)��#x� ��H9d+:)�h�{�&�.�)�h�yb!�b,9d+:)�h�ya�9.c����b.�a�h�;�#9.�)�h�yod�bcy�9/cy�k���y�`9��x� ��H:hm��#��$9c�9�(y���&�c��i�������k�:"*��#��9��9d�:/�y�&:a�y`f�� ��az"l�."�.#ya�y`����.��. 9l`��l;�#9��z"l�."�.#ya�yc�zn�x� ������9/�i#W��H9��yn y.#ya�yo.x�#:gg���z+��e��#x� ���yn zg :)�z-)�c��k�9�$:/���#9�$y�8�.�9���b�9�����9�`��#{�#9��y��9�`����/&���9�.�ab9c����9�`�� ��H:gg�aj9lc���y�/�����#:`"y.��ke�neycm9.#y�/��.�� ��H9�j�. 9�j��&��j��-z)�� ynl��o��%��+9."y��yk���-�����9�n�oey.�9��9� yd#�chy/c��#9.#z-���k�+�:hmx� ��H9�h�/��n�9�*9f﹨!�d#��#9a�z`"x�#:n�:+�8�#y�h�.#yf繧ix� ��HT9..��n�e�;�&��!��o��hyf�k��g*:hm��#�."�����#:hm��#�d�8�#9..�hmH�9b�9� H�9��y�/��#y.b�e�9.#ya�yi.y�`9. :`d��(y�⹪*��hx� ���fa9.��..��*��o�d#HT{�#:g :)�z!�(c9�o�d#yk�z(�x� �S]K\��\��K���ۘ9c��g*[�ܙH�\��X�9d��YT�ܙH9.+z+��f!y��9��8� ��B���ۛ�YT����΋���]X����K�][]^XL�����S]Kܙ[X\�\���ۛ�Y݌K�����S]KLK����][��YۙY�\H�B���^�H������͈�B��X�ەT����΋�ܘ]˙�]X�\�\��۝[����K�][]^XL�����S]K�XZ[�ԙ\��\��\�М�[��X�ۋ��ȋB��[���܈����ю�H�B���[�RY[�Y�Y\������K�][]^XK�[S�]]�H�B��Y[�Y�Y\������K�][]^XK�[S�]]�H�B�KB
