@@ -7,9 +7,21 @@
   "apps": [
     {
       "name": "轻哩 LiLite",
+      "version": "1.0.75",
+      "versionDate": "2026-12-13T23:41:18+08:00",
+      "versionDescription": "### 新功能\n\n- 听视频迷你条：\n  - 听视频页往下滑，会缩成页面底部的迷你条，声音继续；点迷你条放大回听视频页，点 ✕ 结束收听，视频停在听到的位置。\n  - 回到首页等主页面时，iOS 26.1 及以上的迷你条在底栏上的附件位，更早的系统浮在底栏上方。\n  - 打开别的视频时，听视频暂停让出，迷你条留着。\n- 全屏转屏按钮：开着竖屏方向锁定，或全屏保持原来方向时，手机转了方向，画面左侧中间会出现转屏按钮，点一下画面转到手持方向（直播间在右侧）。\n- SDR 转 HDR（Beta，设置 › 播放器 › 画面与音轨 › 画质增强）：把普通视频提亮，白色和高光进入 HDR 亮度。只在 HDR 屏幕上、对 App 内核播放的普通视频生效，直播和 HDR 片源不变，下次播放生效。默认关闭。\n- 首页封面比例可选 4:3 / 16:9（设置 › 外观与布局）：默认 4:3 同官方，16:9 显示完整封面。\n- 播放器按钮可以加「空降标记」（设置 › 播放器按钮）：开了空降助手或 AI 空降助手时出现，点开空降标记列表；上次分析失败时带红点，点一下重新分析。\n- Agent：\n  - 对话存在本机，重启后还在，按账号分开。\n  - 长按底栏打开 Agent。\n\n### 改进\n\n- 长按倍速重做：\n  - 按住画面时左右滑动调速度（0.5 倍到 4 倍），经过常用档位时轻震。\n  - 手指往上滑一段就锁定当前速度，和在倍速菜单里选的一样；没锁就松手，回到长按前的速度。\n  - 提示放在画面顶部，两行显示当前速度和「上滑锁定」。\n  - 暂停时长按也能快进；竖屏刷视频里同样适用，按住时不会翻页。\n- 竖屏刷视频默认 1080P。在竖屏里手动换的清晰度，对之后刷到的视频一直生效，直到离开竖屏。\n- 评论区点整条评论都能回复（照官方客户端）：\n  - 主列表里点纯文字评论弹出回复框，带图的评论进评论详情。\n  - 评论详情和对话页里，点楼主或任意一条回复都能回复它。\n  - 头像、昵称、按钮、图片、正文里的链接照常各自响应。\n- 全屏里点「选集」直接打开选集页，列表带封面、时长和 UP 主。\n- 番剧页和手机直播间横过手机直接进全屏，竖回来退出。\n- 「我的」页分组按导航布局里的顺序排；空的分组保留标题，点进去还是完整列表。\n- 「首页列数」挪到外观与布局，和单列模式、封面比例放在一起。\n- 只有一个「好」按钮的提示弹窗（保存成功、操作失败等）改成轻提示。\n- AI 空降助手遇到超时、服务器错误、限流或空回复时自动重试，最多三次。\n- UP 主空间上下快速滑动更流畅，标签栏吸顶时不再跳一下。\n- 消息里的通知列表去掉分割线，和其他列表一致。\n\n### 修复\n\n- 评论长按菜单有时长按没反应；长按后点旁边关掉菜单，评论会闪白消失。\n- 倍速锁定后点取消，没有回到原来的倍速。\n- 开了「首页推荐不显示竖屏视频」后，点推荐卡片仍会进竖屏播放器。\n- iOS 17 上悬浮底栏的选中块一直停在首页。\n- 动态图片的实况角标被裁掉；打开实况图时先黑一下。\n- iPad 动态多栏里，折叠的动态留出一张卡的空位。\n- 消息页下拉刷新时，主题的刷新图压到标题上。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.75/LiLite-1.0.75-unsigned.ipa",
+      "size": "39107232",
+      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "#3F8DF5",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "identifier": "com.liuliuya.PiliNative"
+    },
+    {
+      "name": "轻哩 LiLite",
       "version": "1.0.74",
       "versionDate": "2026-12-12T15:43:58+08:00",
-      "versionDescription": "### 新功能\n\n- Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n  - 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n  - 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n  - 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n  - 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n  - 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n  - 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n- 消息提醒（设置 › 通知 › 消息推送）：\n  - iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。\n  - 提醒可能延迟，低电量模式下可能暂停；从后台划掉轻哩后要重新打开才能继续。\n  - 为了锁屏时也能查询，当前账号的 SESSDATA 会单独存一份在本机钥匙串，关闭后删除。\n\n### 改进\n\n- 评论回复详情页（点「共 N 条回复」进入）：\n  - 推入时不再掉帧。\n  - 返回手势跟手：页面和手指对齐，松手按速度滑出或弹回。\n  - 竖屏评论抽屉和 iPad / Duo 的右侧评论栏也一样（右侧栏还没在真机上试过）。\n- 竖屏评论区的「简介 / 评论」切换：下划线跟着手指滑动，过半就切换，不再等页面停稳才动。\n- 竖屏左滑进 UP 主的视频后弹出的投稿列表改成白底，和评论区一致。\n\n### 修复\n\n- 视频页评论区：在回复详情里往上翻、播放器收成「继续播放」后返回，下面的评论不再空出一大片，返回后也停在收起的位置，不会跳回去。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "versionDescription": "### 新功能\n\n- Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n  - 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n…",
       "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
       "size": "38807774",
       "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
@@ -60,18 +72,6 @@
       "versionDescription": "### 新功能\n\n- 主题商店（GitHub 版）：\n  - 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n  - 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n…",
       "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
       "size": "37697627",
-      "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
-      "tintColor": "#3F8DF5",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "identifier": "com.liuliuya.PiliNative"
-    },
-    {
-      "name": "轻哩 LiLite",
-      "version": "1.0.69",
-      "versionDate": "2026-12-09T13:42:10+08:00",
-      "versionDescription": "### 新功能\n\n- 画中画小窗显示字幕：选了人工 / AI 字幕（含双语和导入的字幕）后，mpv 和系统播放器两个内核的小窗里都会跟着显示，切字幕、拖动、倍速都同步。\n- 杜比全景声：mpv 内核自己解 E-AC-3 / AC-3 音轨，不再悄悄换成系统播放器。连着蓝牙耳机时按 5.1 多声道输出，AirPods 等耳机可以打开空间音频（还没在 AirPods 上实测，欢迎反馈）；用扬声器时照旧\n…",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa",
-      "size": "37302136",
       "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
       "tintColor": "#3F8DF5",
       "bundleIdentifier": "com.liuliuya.PiliNative",
