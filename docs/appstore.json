@@ -44,7 +44,7 @@
     {
       "name": "轻哩 LiLite",
       "version": "1.0.77",
-      "versionDate": "2026-12-14T20:53:17+08:00",
+      "versionDate": "2026-12-14T12:53:17+08:00",
       "versionDescription": "### 新功能\n\n- AI 字幕：\n  - 没有字幕的视频，在字幕面板（半屏和全屏都有）里点「AI 字幕」，用本机语音识别生成字幕，不用 API Key。\n  - 生成后自动选上并保存在本机，下次打开这个视频时，它会和视频自带的字幕排在一起（「中文 · 本机生成（AI）」）。\n…",
       "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
       "size": "39887499",
